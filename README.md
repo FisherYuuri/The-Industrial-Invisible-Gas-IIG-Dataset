@@ -1,9 +1,13 @@
+
+
 # The-Industrial-Invisible-Gas-IIG-Dataset
 This is the home page for the paper “A Lightweight Network Based on Local-Global Feature Fusion For Real-Time Industrial Invisible Gas Detection with Infrared Thermography”.
 ### [Paper](https://www.sciencedirect.com/science/article/pii/S1568494623011560)
 # GasViT Network
 
 ![image](GasViTNetwork.png)
+
+The GasViT network code is located in `GasViT.py`.
 
 # IIG Dataset
 
